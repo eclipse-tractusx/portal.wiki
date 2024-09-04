@@ -6,7 +6,16 @@ If you have nothing to show, please note this with "no new changes". 
 ***
 
 1. > Martin | Tickets/Topic | Time |
-2. > Mano | Tickets/Topic | Time |
+2. > Mano
+
+Portal
+
+#980,#955,#941,#1027,#1016,#623,#887,#888,#1026,#1034
+
+Shared components
+
+#223,#270,#115,#232 | 15mins
+
 3. > Lavanya | Tickets/Topic | Time |
 4. > Phil | Tickets/Topic | Time |
 5. > Evelyn | Tickets/Topic | Time |
