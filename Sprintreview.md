@@ -3,7 +3,7 @@ If you have nothing to show, please note this with "no new changes".
 
 ### PI 14 Sprint 02
 
-| Name | Tickets/Topic | Time (minutes |
+| Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
 | Martin | Reviews in shared components and portal frontend repo | - |
 | Mano | Portal: #980, #955, #941, #1027, #1016, #623, #887, #888, #1026, #1034<br>Shared components: #223, #270, #115, #232 | 15 |
