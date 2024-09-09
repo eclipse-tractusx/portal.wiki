@@ -6,6 +6,9 @@ If you have nothing to show, please note this with "no new changes". 
 ***
 
 1. > Martin | Tickets/Topic | Time |
+
+Reviews in shared components and portal frontend repo
+
 2. > Mano
 
 Portal
