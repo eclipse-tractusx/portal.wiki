@@ -26,3 +26,42 @@ If you have nothing to show, please note this with "no new changes".
 | Kunal | - | - |
 | Anurag | - | - |
 | Norbert | - | - |
+
+### PI 14 Sprint 04
+
+| Name | Tickets/Topic | Time (minutes) |
+| --- | --- | --- |
+| Martin | - | - |
+| Mano | - | - |
+| Lavanya | - | - |
+| Phil | - | - |
+| Evelyn | - | - |
+| Kunal | - | - |
+| Anurag | - | - |
+| Norbert | - | - |
+
+### PI 14 Sprint 05
+
+| Name | Tickets/Topic | Time (minutes) |
+| --- | --- | --- |
+| Martin | - | - |
+| Mano | - | - |
+| Lavanya | - | - |
+| Phil | - | - |
+| Evelyn | - | - |
+| Kunal | - | - |
+| Anurag | - | - |
+| Norbert | - | - |
+
+### PI 14 Sprint 06
+
+| Name | Tickets/Topic | Time (minutes) |
+| --- | --- | --- |
+| Martin | - | - |
+| Mano | - | - |
+| Lavanya | - | - |
+| Phil | - | - |
+| Evelyn | - | - |
+| Kunal | - | - |
+| Anurag | - | - |
+| Norbert | - | - |
