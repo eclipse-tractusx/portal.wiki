@@ -20,7 +20,7 @@ If you have nothing to show, please note this with "no new changes".
 | --- | --- | --- |
 | Martin | - | - |
 | Mano | [1015](https://github.com/eclipse-tractusx/portal-frontend/issues/1015), [1089](https://github.com/eclipse-tractusx/portal-frontend/issues/1089), [1123](https://github.com/eclipse-tractusx/portal-frontend/issues/1123) | 5 mins |
-| Lavanya | Portal Frontend: [1064](https://github.com/eclipse-tractusx/portal-frontend/issues/1064), [1078](https://github.com/eclipse-tractusx/portal-frontend/issues/1078), [669](https://github.com/eclipse-tractusx/portal-frontend/issues/669), [541](https://github.com/eclipse-tractusx/portal-frontend/issues/541) | 6 |
+| Lavanya | Portal Frontend: [1064](https://github.com/eclipse-tractusx/portal-frontend/issues/1064), [1078](https://github.com/eclipse-tractusx/portal-frontend/issues/1078), [669](https://github.com/eclipse-tractusx/portal-frontend/issues/669), [541](https://github.com/eclipse-tractusx/portal-frontend/issues/541), [1014](https://github.com/eclipse-tractusx/portal-frontend/issues/1014) | 6 |
 | Phil | - | - |
 | Evelyn | - | - |
 | Kunal | - | - |
