@@ -24,7 +24,7 @@ If you have nothing to show, please note this with "no new changes".
 | Phil | - | - |
 | Evelyn | Portal: [finalize v2.2.0](https://github.com/eclipse-tractusx/portal/issues/423), [Release v2.3.0-alpha.1](https://github.com/eclipse-tractusx/portal/issues/433) <br> Issuer: [Release 1.2.0-alpha.1](https://github.com/eclipse-tractusx/ssi-credential-issuer/issues/259) <br> IAM: [seed variables and client secrets (still WIP)](https://github.com/eclipse-tractusx/portal-iam/issues/86) <br> Overall: [introduce TruffleHog](https://github.com/eclipse-tractusx/portal/issues/397), [solve Dependabot issues](https://github.com/eclipse-tractusx/portal/issues/434), PR Reviews | 5 |
 | Kunal | - | - |
-| Anurag | - | - |
+| Anurag | [976](https://github.com/eclipse-tractusx/portal-backend/issues/976) | 2 |
 | Norbert | - | - |
 
 ### PI 14 Sprint 04
