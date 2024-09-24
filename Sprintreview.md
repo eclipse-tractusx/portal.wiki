@@ -23,7 +23,7 @@ If you have nothing to show, please note this with "no new changes".
 | Lavanya | Portal Frontend: [1064](https://github.com/eclipse-tractusx/portal-frontend/issues/1064), [1078](https://github.com/eclipse-tractusx/portal-frontend/issues/1078), [669](https://github.com/eclipse-tractusx/portal-frontend/issues/669), [541](https://github.com/eclipse-tractusx/portal-frontend/issues/541), [1014](https://github.com/eclipse-tractusx/portal-frontend/issues/1014) | 6 |
 | Phil | - | - |
 | Evelyn | Portal: [finalize v2.2.0](https://github.com/eclipse-tractusx/portal/issues/423), [Release v2.3.0-alpha.1](https://github.com/eclipse-tractusx/portal/issues/433) <br> Issuer: [Release 1.2.0-alpha.1](https://github.com/eclipse-tractusx/ssi-credential-issuer/issues/259) <br> IAM: [seed variables and client secrets (still WIP)](https://github.com/eclipse-tractusx/portal-iam/issues/86) <br> Overall: [introduce TruffleHog](https://github.com/eclipse-tractusx/portal/issues/397), [solve Dependabot issues](https://github.com/eclipse-tractusx/portal/issues/434), PR Reviews | 5 |
-| Kunal | - | - |
+| Kunal | Portal Frontend:[949](https://github.com/eclipse-tractusx/portal-frontend/issues/949), <br>Shared components: [254](https://github.com/eclipse-tractusx/portal-shared-components/issues/254) | 5 |
 | Anurag | [976](https://github.com/eclipse-tractusx/portal-backend/issues/976), [879](https://github.com/eclipse-tractusx/portal-backend/issues/879) | 2 |
 | Norbert | - | - |
 
