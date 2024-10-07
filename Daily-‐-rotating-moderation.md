@@ -5,13 +5,12 @@ Start: 09:00 am(German Time), Friday Daily Time is 10:00 am (German Time)
 
 
 ### Week & Moderator
-* 05th. - 9th August - Max
-* 12th - 16th August - Phil
-* 19th - 23th August - Lavanya
-* 26th - 30th August - Mano
-* 2nd - 6th September - Martin
-* 9th - 13th September - Anurag
-* 16th - 20th September - Norbert
-* 23th - 27th September - Evelyn
-* 30th Sep - 4th Oct - Kunal
-
+* 7th - 11th October - Max
+* 14th - 18th October - Phil
+* 21st - 25th October - Lavanya
+* 28th Oct - 1st Nov - Mano
+* 4th - 8th November - Martin
+* 11th - 15th November - Anurag
+* 18th - 22nd November - Norbert
+* 25th - 29th November - Evelyn
+* 2nd - 6th December - Kunal
