@@ -35,7 +35,7 @@ If you have nothing to show, please note this with "no new changes".
 | Mano | - | - |
 | Lavanya | - | - |
 | Phil | - | - |
-| Evelyn | - | - |
+| Evelyn | IAM: [seed variables and client secrets](https://github.com/eclipse-tractusx/portal-iam/pull/141) <br> [Enable configMap to seed test data](https://github.com/eclipse-tractusx/ssi-credential-issuer/issues/207) (together with Phil) | 20 |
 | Kunal | - | - |
 | Anurag | - | - |
 | Norbert | - | - |
