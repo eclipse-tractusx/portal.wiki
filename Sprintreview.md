@@ -37,7 +37,7 @@ If you have nothing to show, please note this with "no new changes".
 | Phil | [configMaps](https://github.com/eclipse-tractusx/ssi-credential-issuer/issues/207) (with Evelyn) <br> [1022](https://github.com/eclipse-tractusx/portal-backend/issues/1022) <br> [840](https://github.com/eclipse-tractusx/portal-backend/issues/840)<br> [897](https://github.com/eclipse-tractusx/portal-backend/issues/897) | 10 |
 | Evelyn | IAM: [seed variables and client secrets](https://github.com/eclipse-tractusx/portal-iam/pull/141), [Keycloak Upgrade (WIP)](https://github.com/eclipse-tractusx/portal-iam/issues/85) <br> [Enable configMap to seed test data](https://github.com/eclipse-tractusx/ssi-credential-issuer/issues/207) (together with Phil) <br> [Enabling of API Hub](https://github.com/eclipse-tractusx/api-hub/issues/20) <br> PR Reviews | 20 |
 | Kunal | - | - |
-| Anurag | - | - |
+| Anurag | Nothing to show PR raised yesterday due to admin rights issue | - |
 | Norbert | - | - |
 
 ### PI 14 Sprint 05
