@@ -32,7 +32,7 @@ If you have nothing to show, please note this with "no new changes".
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
 | Martin | - | - |
-| Mano | [1034](https://github.com/eclipse-tractusx/portal-frontend/issues/1034), [700](https://github.com/eclipse-tractusx/portal-frontend/issues/700) | - |
+| Mano | [1034](https://github.com/eclipse-tractusx/portal-frontend/issues/1034), [700](https://github.com/eclipse-tractusx/portal-frontend/issues/700) and PR reviews | 3 mins |
 | Lavanya |  Portal Frontend: [1108](https://github.com/eclipse-tractusx/portal-frontend/issues/1108), [1182](https://github.com/eclipse-tractusx/portal-frontend/issues/1182), [1124](https://github.com/eclipse-tractusx/portal-frontend/issues/1124), [1190](https://github.com/eclipse-tractusx/portal-frontend/issues/1190), [1170](https://github.com/eclipse-tractusx/portal-frontend/issues/1170), [1171](https://github.com/eclipse-tractusx/portal-frontend/issues/1171)| 4 |
 | Phil | [configMaps](https://github.com/eclipse-tractusx/ssi-credential-issuer/issues/207) (with Evelyn) <br> [1022](https://github.com/eclipse-tractusx/portal-backend/issues/1022) <br> [840](https://github.com/eclipse-tractusx/portal-backend/issues/840)<br> [897](https://github.com/eclipse-tractusx/portal-backend/issues/897) | 10 |
 | Evelyn | IAM: [seed variables and client secrets](https://github.com/eclipse-tractusx/portal-iam/pull/141), [Keycloak Upgrade (WIP)](https://github.com/eclipse-tractusx/portal-iam/issues/85) <br> [Enable configMap to seed test data](https://github.com/eclipse-tractusx/ssi-credential-issuer/issues/207) (together with Phil) <br> [Enabling of API Hub](https://github.com/eclipse-tractusx/api-hub/issues/20) <br> PR Reviews | 20 |
