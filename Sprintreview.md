@@ -50,7 +50,7 @@ If you have nothing to show, please note this with "no new changes".
 | Phil | - | - |
 | Evelyn | IAM: [Keycloak Upgrade](https://github.com/eclipse-tractusx/portal-iam/issues/85) <br> Update playgrounds to use Keycloak instances with dynamic config seeding [#453](https://github.com/eclipse-tractusx/portal/issues/453), [umbrella#126](https://github.com/eclipse-tractusx/tractus-x-umbrella/issues/126) <br> Portal: [Enable dynamic seeding of operator BPN, etc.](https://github.com/eclipse-tractusx/portal/issues/449), [Define default test data and enable via configMap](https://github.com/eclipse-tractusx/portal/issues/447) (together with Phil) <br> Release [#463](https://github.com/eclipse-tractusx/portal/issues/463), [#272](https://github.com/eclipse-tractusx/ssi-credential-issuer/issues/272) <br> PR Reviews | 15 |
 | Kunal | - | - |
-| Anurag | - | - |
+| Anurag | [879](https://github.com/eclipse-tractusx/portal-backend/issues/879), [1070](https://github.com/eclipse-tractusx/portal-backend/issues/1070), [971](https://github.com/eclipse-tractusx/portal-backend/issues/971), [720](https://github.com/eclipse-tractusx/portal-backend/issues/720) | - |
 | Norbert | - | - |
 
 ### PI 14 Sprint 06
