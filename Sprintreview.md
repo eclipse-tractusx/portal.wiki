@@ -44,7 +44,7 @@ If you have nothing to show, please note this with "no new changes".
 
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
-| Martin | - | - |
+| Martin | reviews, dependency upgrade, refactored env var inject | - |
 | Mano | - | - |
 | Lavanya | Portal Frontend: [1239](https://github.com/eclipse-tractusx/portal-frontend/issues/1239), [1205](https://github.com/eclipse-tractusx/portal-frontend/issues/1205), [1228](https://github.com/eclipse-tractusx/portal-frontend/issues/1228), [1236](https://github.com/eclipse-tractusx/portal-frontend/issues/1236), [1252](https://github.com/eclipse-tractusx/portal-frontend/issues/1252) | 4 |
 | Phil | [Overwriteable Seeding data](https://github.com/eclipse-tractusx/portal/issues/447) (together with Evelyn) | 5 |
