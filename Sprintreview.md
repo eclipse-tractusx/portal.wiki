@@ -53,7 +53,20 @@ If you have nothing to show, please note this with "no new changes".
 | Anurag | [879](https://github.com/eclipse-tractusx/portal-backend/issues/879), [1070](https://github.com/eclipse-tractusx/portal-backend/issues/1070), [971](https://github.com/eclipse-tractusx/portal-backend/issues/971), [720](https://github.com/eclipse-tractusx/portal-backend/issues/720) | 4 |
 | Norbert | - | - |
 
-### PI 14 Sprint 06
+### Sprint 06
+
+| Name | Tickets/Topic | Time (minutes) |
+| --- | --- | --- |
+| Martin | - | - |
+| Mano | - | - |
+| Lavanya | - | - |
+| Phil | - | - |
+| Evelyn | - | - |
+| Kunal | - | - |
+| Anurag | - | - |
+| Norbert | - | - |
+
+### Sprint 07
 
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
