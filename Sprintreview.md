@@ -58,7 +58,7 @@ If you have nothing to show, please note this with "no new changes".
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
 | Martin | - | - |
-| Mano | - | - |
+| Mano | Portal: [1015](https://github.com/eclipse-tractusx/portal-frontend/issues/1015), [1224](https://github.com/eclipse-tractusx/portal-frontend/issues/1224), [1123](https://github.com/eclipse-tractusx/portal-frontend/issues/1123) | 5 |
 | Lavanya | - | - |
 | Phil | - | - |
 | Evelyn | - | - |
