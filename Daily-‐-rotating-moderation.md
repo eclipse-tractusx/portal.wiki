@@ -14,4 +14,4 @@ Start: 09:00 am(German Time), Friday Daily Time is 10:00 am (German Time)
 * 18th - 22nd November - Norbert
 * 25th - 29th November - Evelyn
 * 2nd - 6th December - Kunal
-* 9th - 13th December - Ram
+* 9th - 13th December - Gopal
