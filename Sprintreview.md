@@ -61,7 +61,7 @@ If you have nothing to show, please note this with "no new changes".
 | Mano | - | - |
 | Lavanya | - | - |
 | Phil | - | - |
-| Evelyn | - | - |
+| Evelyn | Mainly vacation <br> [First Release Candidates for 24.12](https://github.com/eclipse-tractusx/portal/issues/465) | - |
 | Kunal | - | - |
 | Anurag | - | - |
 | Norbert | - | - |
