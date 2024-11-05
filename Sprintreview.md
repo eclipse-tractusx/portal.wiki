@@ -57,7 +57,7 @@ If you have nothing to show, please note this with "no new changes".
 
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
-| Martin | - | - |
+| Martin | no features, just reviews | - |
 | Mano | Portal frontend : [915](https://github.com/eclipse-tractusx/portal-frontend/issues/915), [1159](https://github.com/eclipse-tractusx/portal-frontend/issues/1159), [1227](https://github.com/eclipse-tractusx/portal-frontend/issues/1227), [1231](https://github.com/eclipse-tractusx/portal-frontend/issues/1231), [1243](https://github.com/eclipse-tractusx/portal-frontend/issues/1243), [1244](https://github.com/eclipse-tractusx/portal-frontend/issues/1244), [1245](https://github.com/eclipse-tractusx/portal-frontend/issues/1245) | 10 |
 | Lavanya | - | - |
 | Phil | - | - |
