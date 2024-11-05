@@ -62,7 +62,7 @@ If you have nothing to show, please note this with "no new changes".
 | Lavanya | - | - |
 | Phil | - | - |
 | Evelyn | Mainly vacation <br> [First Release Candidates for 24.12](https://github.com/eclipse-tractusx/portal/issues/465) | - |
-| Kunal | - | - |
+| Kunal | Portal Frontend:[1216](https://github.com/eclipse-tractusx/portal-frontend/issues/1216),[1147](https://github.com/eclipse-tractusx/portal-frontend/issues/1147) | 5 |
 | Anurag | - | - |
 | Norbert | - | - |
 
