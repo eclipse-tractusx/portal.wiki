@@ -45,7 +45,7 @@ If you have nothing to show, please note this with "no new changes".
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
 | Martin | reviews, dependency upgrade, refactored env var inject | 3 |
-| Mano | Portal: [1015](https://github.com/eclipse-tractusx/portal-frontend/issues/1015), [1224](https://github.com/eclipse-tractusx/portal-frontend/issues/1224), [1123](https://github.com/eclipse-tractusx/portal-frontend/issues/1123) | 5 |
+| Mano | Portal: [1015](https://github.com/eclipse-tractusx/portal-frontend/issues/1015), [1224](https://github.com/eclipse-tractusx/portal-frontend/issues/1224), [1123](https://github.com/eclipse-tractusx/portal-frontend/issues/1123) [1226](https://github.com/eclipse-tractusx/portal-frontend/issues/1226) | 5 |
 | Lavanya | Portal Frontend: [1239](https://github.com/eclipse-tractusx/portal-frontend/issues/1239), [1205](https://github.com/eclipse-tractusx/portal-frontend/issues/1205), [1228](https://github.com/eclipse-tractusx/portal-frontend/issues/1228), [1236](https://github.com/eclipse-tractusx/portal-frontend/issues/1236), [1252](https://github.com/eclipse-tractusx/portal-frontend/issues/1252) | 4 |
 | Phil | [Overwriteable Seeding data](https://github.com/eclipse-tractusx/portal/issues/447) (together with Evelyn) | 5 |
 | Evelyn | IAM: [Keycloak Upgrade](https://github.com/eclipse-tractusx/portal-iam/issues/85) <br> Update playgrounds to use Keycloak instances with dynamic config seeding [#453](https://github.com/eclipse-tractusx/portal/issues/453), [umbrella#126](https://github.com/eclipse-tractusx/tractus-x-umbrella/issues/126) <br> Portal: [Enable dynamic seeding of operator BPN, etc.](https://github.com/eclipse-tractusx/portal/issues/449), [Define default test data and enable via configMap](https://github.com/eclipse-tractusx/portal/issues/447) (together with Phil) <br> Release [#463](https://github.com/eclipse-tractusx/portal/issues/463), [#272](https://github.com/eclipse-tractusx/ssi-credential-issuer/issues/272) <br> PR Reviews | 15 |
@@ -58,7 +58,7 @@ If you have nothing to show, please note this with "no new changes".
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
 | Martin | - | - |
-| Mano | - | - |
+| Mano | [915](https://github.com/eclipse-tractusx/portal-frontend/issues/915), [1159](https://github.com/eclipse-tractusx/portal-frontend/issues/1159), [1227](https://github.com/eclipse-tractusx/portal-frontend/issues/1227), [1231](https://github.com/eclipse-tractusx/portal-frontend/issues/1231), [1243](https://github.com/eclipse-tractusx/portal-frontend/issues/1243), [1244](https://github.com/eclipse-tractusx/portal-frontend/issues/1244), [1245](https://github.com/eclipse-tractusx/portal-frontend/issues/1245) | 10 |
 | Lavanya | - | - |
 | Phil | - | - |
 | Evelyn | Mainly vacation <br> [First Release Candidates for 24.12](https://github.com/eclipse-tractusx/portal/issues/465) | - |
