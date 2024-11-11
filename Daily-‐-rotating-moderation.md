@@ -15,3 +15,4 @@ Start: 09:00 am(German Time), Friday Daily Time is 10:00 am (German Time)
 * 25th - 29th November - Evelyn
 * 2nd - 6th December - Kunal
 * 9th - 13th December - Gopal
+* 16th - 20th December - Preeti
