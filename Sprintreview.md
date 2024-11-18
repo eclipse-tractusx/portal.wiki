@@ -74,7 +74,7 @@ If you have nothing to show, please note this with "no new changes".
 | Mano | - | - |
 | Lavanya | - | - |
 | Phil | - | - |
-| Evelyn | - | - |
+| Evelyn | R24.12 E2E Testing and Fixes, R25.03 Refinement&Planning, Internal Workshop, Umbrella Helm Chart, SSI Expert Group, Reviews | - |
 | Kunal | - | - |
 | Anurag | - | - |
 | Norbert | - | - |
