@@ -70,7 +70,7 @@ If you have nothing to show, please note this with "no new changes".
 
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
-| Martin | - | - |
+| Martin | Highlight: broken shared component deps fix, code reviews | 3 |
 | Mano | - | - |
 | Lavanya |  Portal Frontend: [1148](https://github.com/eclipse-tractusx/portal-frontend/issues/1148), [1324](https://github.com/eclipse-tractusx/portal-frontend/issues/1324), [1238](https://github.com/eclipse-tractusx/portal-frontend/issues/1238), [1077](https://github.com/eclipse-tractusx/portal-frontend/issues/1077) | 5 |
 | Phil | - | - |
