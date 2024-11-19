@@ -72,7 +72,7 @@ If you have nothing to show, please note this with "no new changes".
 | --- | --- | --- |
 | Martin | - | - |
 | Mano | - | - |
-| Lavanya | - | - |
+| Lavanya |  Portal Frontend: [1148](https://github.com/eclipse-tractusx/portal-frontend/issues/1148), [1324](https://github.com/eclipse-tractusx/portal-frontend/issues/1324), [1238](https://github.com/eclipse-tractusx/portal-frontend/issues/1238), [1077](https://github.com/eclipse-tractusx/portal-frontend/issues/1077) | 5 |
 | Phil | - | - |
 | Evelyn | R24.12 E2E Testing and Fixes, R25.03 Refinement&Planning, Internal Workshop, Umbrella Helm Chart, SSI Expert Group, Reviews | - |
 | Kunal | - | - |
