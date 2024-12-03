@@ -38,7 +38,7 @@ If you have nothing to show, please note this with "no new changes".
 | Lavanya |  - | - |
 | Phil | - | - |
 | Evelyn | - | - |
-| Kunal |- | - |
+| Kunal |Portal: [1335](https://github.com/eclipse-tractusx/portal-frontend/issues/1335), [1225](https://github.com/eclipse-tractusx/portal-frontend/issues/1225), [1226](https://github.com/eclipse-tractusx/portal-frontend/issues/1226) | 5 |
 | Anurag | [1138](https://github.com/eclipse-tractusx/portal-backend/issues/1138), [1183](https://github.com/eclipse-tractusx/portal-backend/issues/1183), [1185](https://github.com/eclipse-tractusx/portal-backend/issues/1185), [1187](https://github.com/eclipse-tractusx/portal-backend/issues/1187)| 2 |
 | Preeti |- | - |
 | Norbert | - | - |
