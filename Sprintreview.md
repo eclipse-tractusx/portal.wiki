@@ -37,7 +37,7 @@ If you have nothing to show, please note this with "no new changes".
 | Mano | Portal: [1328](https://github.com/eclipse-tractusx/portal-frontend/issues/1328), [1158](https://github.com/eclipse-tractusx/portal-frontend/issues/1158), [1172](https://github.com/eclipse-tractusx/portal-frontend/issues/1172) | 10 |
 | Lavanya |  - | - |
 | Phil | - | - |
-| Evelyn | - | - |
+| Evelyn | Wrap R24.12 <br> [sig#920](https://github.com/eclipse-tractusx/sig-release/issues/920) <br> [sig#921](https://github.com/eclipse-tractusx/sig-release/issues/921) <br> [sig#922](https://github.com/eclipse-tractusx/sig-release/issues/922) <br> [sig#1335](https://github.com/eclipse-tractusx/sig-release/issues/923) <br> Bugfixes/enhancements seeding e.g. [#1172](https://github.com/eclipse-tractusx/portal-backend/issues/1172)| 5 |
 | Kunal |Portal: [1335](https://github.com/eclipse-tractusx/portal-frontend/issues/1335), [1225](https://github.com/eclipse-tractusx/portal-frontend/issues/1225), [1226](https://github.com/eclipse-tractusx/portal-frontend/issues/1226) | 5 |
 | Anurag | [1138](https://github.com/eclipse-tractusx/portal-backend/issues/1138), [1183](https://github.com/eclipse-tractusx/portal-backend/issues/1183), [1185](https://github.com/eclipse-tractusx/portal-backend/issues/1185), [1187](https://github.com/eclipse-tractusx/portal-backend/issues/1187)| 2 |
 | Preeti |- | - |
