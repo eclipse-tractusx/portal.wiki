@@ -15,7 +15,15 @@ If you have nothing to show, please note this with "no new changes".
 | Preeti |- | - |
 | Norbert | - | - |
 
+#### Retrospective Topics
+
+| Name | Topic Description | 
+| --- | --- |
+| - | - |
+
 ### Sprint 09
+
+#### Demo
 
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
@@ -28,6 +36,13 @@ If you have nothing to show, please note this with "no new changes".
 | Anurag |- | - |
 | Preeti |- | - |
 | Norbert | - | - |
+
+#### Retrospective Topics
+
+| Name | Topic Description | 
+| --- | --- | --- |
+| - | - | - |
+
 
 ### Sprint 08
 
