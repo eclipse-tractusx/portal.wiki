@@ -76,5 +76,5 @@ If you have nothing to show, please note this with "no new changes".
 | Phil | - | - |
 | Evelyn | R24.12 E2E Testing and Fixes, R25.03 Refinement&Planning, Internal Workshop, Umbrella Helm Chart, SSI Expert Group, Reviews | - |
 | Kunal |Portal Frontend:[1216](https://github.com/eclipse-tractusx/portal-frontend/issues/1216), [1147](https://github.com/eclipse-tractusx/portal-frontend/issues/1147), [1226](https://github.com/eclipse-tractusx/portal-frontend/issues/1226), [1225](https://github.com/eclipse-tractusx/portal-frontend/issues/1225), [1237](https://github.com/eclipse-tractusx/portal-frontend/issues/1237) | 8 |
-| Anurag | - | - |
+| Anurag | [880](https://github.com/eclipse-tractusx/portal-backend/issues/880)| - |
 | Norbert | - | - |
