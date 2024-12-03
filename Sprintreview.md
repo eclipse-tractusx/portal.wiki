@@ -12,6 +12,7 @@ If you have nothing to show, please note this with "no new changes".
 | Evelyn | - | - |
 | Kunal |- | - |
 | Anurag |- | - |
+| Preeti |- | - |
 | Norbert | - | - |
 
 ### Sprint 09
@@ -25,6 +26,7 @@ If you have nothing to show, please note this with "no new changes".
 | Evelyn | - | - |
 | Kunal |- | - |
 | Anurag |- | - |
+| Preeti |- | - |
 | Norbert | - | - |
 
 ### Sprint 08
@@ -38,6 +40,7 @@ If you have nothing to show, please note this with "no new changes".
 | Evelyn | - | - |
 | Kunal |- | - |
 | Anurag | [1138](https://github.com/eclipse-tractusx/portal-backend/issues/1138), [1183](https://github.com/eclipse-tractusx/portal-backend/issues/1183), [1185](https://github.com/eclipse-tractusx/portal-backend/issues/1185), [1187](https://github.com/eclipse-tractusx/portal-backend/issues/1187)| 2 |
+| Preeti |- | - |
 | Norbert | - | - |
 
 ### Sprint 07
