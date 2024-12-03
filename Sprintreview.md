@@ -34,7 +34,7 @@ If you have nothing to show, please note this with "no new changes".
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
 | Martin | - | - |
-| Mano | - | - |
+| Mano | Portal: [1328](https://github.com/eclipse-tractusx/portal-frontend/issues/1328), [1158](https://github.com/eclipse-tractusx/portal-frontend/issues/1158), [1172](https://github.com/eclipse-tractusx/portal-frontend/issues/1172) | 10 |
 | Lavanya |  - | - |
 | Phil | - | - |
 | Evelyn | - | - |
