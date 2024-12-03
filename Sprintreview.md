@@ -78,3 +78,16 @@ If you have nothing to show, please note this with "no new changes".
 | Kunal |Portal Frontend:[1216](https://github.com/eclipse-tractusx/portal-frontend/issues/1216), [1147](https://github.com/eclipse-tractusx/portal-frontend/issues/1147), [1226](https://github.com/eclipse-tractusx/portal-frontend/issues/1226), [1225](https://github.com/eclipse-tractusx/portal-frontend/issues/1225), [1237](https://github.com/eclipse-tractusx/portal-frontend/issues/1237) | 8 |
 | Anurag | [880](https://github.com/eclipse-tractusx/portal-backend/issues/880)| - |
 | Norbert | - | - |
+
+### Sprint 08
+
+| Name | Tickets/Topic | Time (minutes) |
+| --- | --- | --- |
+| Martin | - | - |
+| Mano | - | - |
+| Lavanya |  - | - |
+| Phil | - | - |
+| Evelyn | - | - |
+| Kunal |- | - |
+| Anurag | [1138](https://github.com/eclipse-tractusx/portal-backend/issues/1138), [1183](https://github.com/eclipse-tractusx/portal-backend/issues/1183), [1185](https://github.com/eclipse-tractusx/portal-backend/issues/1185), [1187](https://github.com/eclipse-tractusx/portal-backend/issues/1187)| 2 |
+| Norbert | - | - |
