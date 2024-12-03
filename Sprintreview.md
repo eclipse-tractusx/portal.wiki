@@ -40,8 +40,8 @@ If you have nothing to show, please note this with "no new changes".
 #### Retrospective Topics
 
 | Name | Topic Description | 
-| --- | --- | --- |
-| - | - | - |
+| --- | --- |
+| - | - |
 
 
 ### Sprint 08
