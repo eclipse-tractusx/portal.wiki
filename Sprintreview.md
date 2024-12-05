@@ -6,7 +6,7 @@ If you have nothing to show, please note this with "no new changes".
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
 | Martin | - | - |
-| Mano | - | - |
+| Mano | Portal : 1328 | - |
 | Lavanya |  - | - |
 | Phil | - | - |
 | Evelyn | - | - |
