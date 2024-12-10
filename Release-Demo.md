@@ -2,7 +2,7 @@
 
 Demo during [Portal Open Meeting from Dec 12, 2024](https://eclipse-tractusx.github.io/community/open-meetings/#Portal%20-%20Presentation%20R24.12%20and%20Open%20Meeting).
 
-For a more comprehensive information about the Portal and IAM versions for R24.12 see [sig-release/issues/920](https://github.com/eclipse-tractusx/sig-release/issues/920).
+For more information about the Portal and IAM versions for R24.12 see [sig-release/issues/920](https://github.com/eclipse-tractusx/sig-release/issues/920).
 
 ### Agenda
 
