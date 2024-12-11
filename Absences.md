@@ -4,7 +4,7 @@ In this section you can share the information about a longer absence with your f
 
 | When | When |
 |--------|----------|
-| Evelyn | Dec 16, 2024 - Jan 7, 2024 |
+| Evelyn | Dec 16, 2024 - Jan 7, 2025 |
 |||
 |||
 |||
