@@ -5,14 +5,19 @@ Start: 09:00 am(German Time), Friday Daily Time is 10:00 am (German Time)
 
 
 ### Week & Moderator
-* 7th - 11th October - Max
-* 14th - 18th October - Phil
-* 21st - 25th October - Lavanya
-* 28th Oct - 1st November - Mano
-* 4th - 8th November - Martin
-* 11th - 15th November - Anurag
-* 18th - 22nd November - Norbert
-* 25th - 29th November - Evelyn
-* 2nd - 6th December - Kunal
-* 9th - 13th December - Gopal
-* 16th - 20th December - Preeti
+**January 2025**
+* 6th - 10th January - Phil
+* 13th - 17th January - Max 
+* 20th - 24th January - Lavanya
+* 27th - 31st January - Mano
+
+**February 2025**
+* 3rd - 7th February - Martin
+* 10th - 14th February - Anurag
+* 17th - 21st February - Norbert
+* 24th February - 28th February - Evelyn
+
+**March 2025**
+* 3rd - 7th March - Kunal
+* 10th - 14th March - Gopal
+* 17th - 21st March - Preeti
