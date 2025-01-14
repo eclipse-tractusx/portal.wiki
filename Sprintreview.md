@@ -9,7 +9,7 @@ If you have nothing to show, please note this with "no new changes".
 | Mano | Portal : 1328, 1383 | - |
 | Lavanya |  - | - |
 | Phil | - | - |
-| Evelyn | #[185](https://github.com/eclipse-tractusx/portal-iam/issues/185), [#254](https://github.com/eclipse-tractusx/portal-iam/issues/254), [#492](https://github.com/eclipse-tractusx/portal/issues/492) | 5 |
+| Evelyn | [#185](https://github.com/eclipse-tractusx/portal-iam/issues/185), [#254](https://github.com/eclipse-tractusx/portal-iam/issues/254), [#492](https://github.com/eclipse-tractusx/portal/issues/492) | 5 |
 | Kunal |- | - |
 | Anurag |- | - |
 | Preeti |- | - |
