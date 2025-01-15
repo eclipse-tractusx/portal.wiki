@@ -28,7 +28,7 @@ If you have nothing to show, please note this with "no new changes".
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
 | Martin | - | - |
-| Mano | - | - |
+| Mano | PR reviews, Registration Portal: [302](https://github.com/eclipse-tractusx/portal-frontend-registration/issues/302), [303](https://github.com/eclipse-tractusx/portal-frontend-registration/issues/303) Portal : [1358](https://github.com/eclipse-tractusx/portal-frontend/issues/1358), [1305](https://github.com/eclipse-tractusx/portal-frontend/issues/1305), [1125](https://github.com/eclipse-tractusx/portal-frontend/issues/1125) | 10 |
 | Lavanya |  [1317](https://github.com/eclipse-tractusx/portal-frontend/issues/1317), [1363](https://github.com/eclipse-tractusx/portal-frontend/issues/1363), [1355](https://github.com/eclipse-tractusx/portal-frontend/issues/1355), [1366](https://github.com/eclipse-tractusx/portal-frontend/issues/1366), [1350](https://github.com/eclipse-tractusx/portal-frontend/issues/1350), [1238](https://github.com/eclipse-tractusx/portal-frontend/issues/1238)  | - |
 | Phil | - | - |
 | Evelyn | - | - |
