@@ -8,12 +8,12 @@ Start: 09:00 am(German Time), Friday Daily Time is 10:00 am (German Time)
 **January 2025**
 * 6th - 10th January - Phil
 * 13th - 17th January - Max 
-* 20th - 24th January - Lavanya
+* 20th - 24th January - Anurag
 * 27th - 31st January - Mano
 
 **February 2025**
 * 3rd - 7th February - Martin
-* 10th - 14th February - Anurag
+* 10th - 14th February - Lavanya
 * 17th - 21st February - Norbert
 * 24th February - 28th February - Evelyn
 
