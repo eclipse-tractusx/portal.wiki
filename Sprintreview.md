@@ -11,7 +11,7 @@ If you have nothing to show, please note this with "no new changes".
 | Phil | - | - |
 | Evelyn | - | - |
 | Kunal |[1388](https://github.com/eclipse-tractusx/portal-frontend/issues/1388) | 2 |
-| Anurag |- | - |
+| Anurag | [1240](https://github.com/eclipse-tractusx/portal-backend/issues/1240) merged but yet to be deployed | - |
 | Preeti |- | - |
 | Norbert | - | - |
 
