@@ -10,7 +10,7 @@ If you have nothing to show, please note this with "no new changes".
 | Lavanya |  - | - |
 | Phil | - | - |
 | Evelyn | - | - |
-| Kunal |- | - |
+| Kunal |[1388](https://github.com/eclipse-tractusx/portal-frontend/issues/1388) | 5 |
 | Anurag |- | - |
 | Preeti |- | - |
 | Norbert | - | - |
