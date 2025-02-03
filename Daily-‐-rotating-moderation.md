@@ -12,12 +12,11 @@ Start: 09:00 am(German Time), Friday Daily Time is 10:00 am (German Time)
 * 27th - 31st January - Mano
 
 **February 2025**
-* 3rd - 7th February - Martin
+* 3rd - 7th February - Norbert
 * 10th - 14th February - Lavanya
-* 17th - 21st February - Norbert
+* 17th - 21st February - Preeti
 * 24th February - 28th February - Evelyn
 
 **March 2025**
 * 3rd - 7th March - Kunal
 * 10th - 14th March - Gopal
-* 17th - 21st March - Preeti
