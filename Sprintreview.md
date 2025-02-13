@@ -7,7 +7,7 @@ If you have nothing to show, please note this with "no new changes".
 | --- | --- | --- |
 | Martin | - | - |
 | Mano | [1445](https://github.com/eclipse-tractusx/portal-frontend/issues/1445) | 5 |
-| Lavanya |  [1458](https://github.com/eclipse-tractusx/portal-frontend/issues/1458), [1444](https://github.com/eclipse-tractusx/portal-frontend/issues/1444)  | 5 |
+| Lavanya |  [1458](https://github.com/eclipse-tractusx/portal-frontend/issues/1458), [1444](https://github.com/eclipse-tractusx/portal-frontend/issues/1444)  | 10 |
 | Phil | - | - |
 | Evelyn | [R25.03 Release Candidates](https://github.com/eclipse-tractusx/portal/issues/502) and connected preparations | 3 |
 | Kunal | [1335](https://github.com/eclipse-tractusx/portal-frontend/issues/1335)| 3 |
