@@ -12,7 +12,7 @@ If you have nothing to show, please note this with "no new changes".
 | Evelyn | [R25.03 Release Candidates](https://github.com/eclipse-tractusx/portal/issues/502) and connected preparations | 3 |
 | Kunal | [1335](https://github.com/eclipse-tractusx/portal-frontend/issues/1335)| 3 |
 | Anurag | - | - |
-| Preeti |- | - |
+| Preeti |- | - |https://github.com/eclipse-tractusx/portal-backend/issues/1196 |3|
 | Norbert | - | - |
 
 ### PI 15 Sprint 5
