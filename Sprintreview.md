@@ -1,6 +1,20 @@
 Please enter below which tickets you would like to show in the sprint review and please give a rough time estimate for your presentation.
 If you have nothing to show, please note this with "no new changes".
 
+### PI 15 Sprint 7
+
+| Name | Tickets/Topic | Time (minutes) |
+| --- | --- | --- |
+| Martin | - | - |
+| Mano | - | - |
+| Lavanya | - | - |
+| Phil | - | - |
+| Evelyn | Finalize [R25.03 Release Candidates](https://github.com/eclipse-tractusx/portal/issues/502) for Policy Hub, fix issues from E2E Test 25.03, Prep Refinement Day 2 / Open Planning 25.06, Reviews | - |
+| Kunal | - | - |
+| Anurag | - | - |
+| Preeti | - | - |
+| Norbert | - | - |
+
 ### PI 15 Sprint 6
 
 | Name | Tickets/Topic | Time (minutes) |
