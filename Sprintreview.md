@@ -19,7 +19,7 @@ If you have nothing to show, please note this with "no new changes".
 
 | Name | Tickets/Topic | Time (minutes) |
 | --- | --- | --- |
-| Martin | - | - |
+| Martin | [1487](https://github.com/eclipse-tractusx/portal-frontend/issues/1487), [1483](https://github.com/eclipse-tractusx/portal-frontend/issues/1483), [1305](https://github.com/eclipse-tractusx/portal-frontend/issues/1305), [1496](https://github.com/eclipse-tractusx/portal-frontend/issues/1496), [1445](https://github.com/eclipse-tractusx/portal-frontend/issues/1445), [1494](https://github.com/eclipse-tractusx/portal-frontend/issues/1494) | 10 |
 | Mano | - | - |
 | Lavanya | [1445](https://github.com/eclipse-tractusx/portal-frontend/issues/1445), [1478](https://github.com/eclipse-tractusx/portal-frontend/issues/1478), [1397](https://github.com/eclipse-tractusx/portal-frontend/issues/1397), [1501](https://github.com/eclipse-tractusx/portal-frontend/issues/1501), [1504](https://github.com/eclipse-tractusx/portal-frontend/issues/1504)  | 10 |
 | Phil | - | - |
