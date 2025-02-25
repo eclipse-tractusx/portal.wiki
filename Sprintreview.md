@@ -7,7 +7,7 @@ If you have nothing to show, please note this with "no new changes".
 | --- | --- | --- |
 | Martin | - | - |
 | Mano | - | - |
-| Lavanya | - | - |
+| Lavanya | [1445](https://github.com/eclipse-tractusx/portal-frontend/issues/1445), [1478](https://github.com/eclipse-tractusx/portal-frontend/issues/1478), [1397](https://github.com/eclipse-tractusx/portal-frontend/issues/1397), [1501](https://github.com/eclipse-tractusx/portal-frontend/issues/1501), [1504](https://github.com/eclipse-tractusx/portal-frontend/issues/1504)  | 10 |
 | Phil | - | - |
 | Evelyn | Finalize [R25.03 Release Candidates](https://github.com/eclipse-tractusx/portal/issues/502) for Policy Hub, fix issues from E2E Test 25.03, Prep Refinement Day 2 / Open Planning 25.06, Reviews | - |
 | Kunal | - | - |
@@ -21,7 +21,7 @@ If you have nothing to show, please note this with "no new changes".
 | --- | --- | --- |
 | Martin | - | - |
 | Mano | [1445](https://github.com/eclipse-tractusx/portal-frontend/issues/1445) | 5 |
-| Lavanya |  [1458](https://github.com/eclipse-tractusx/portal-frontend/issues/1458), [1444](https://github.com/eclipse-tractusx/portal-frontend/issues/1444)  | 10 |
+| Lavanya |  [1458](https://github.com/eclipse-tractusx/portal-frontend/issues/1458), [1444](https://github.com/eclipse-tractusx/portal-frontend/issues/1444), [1460](https://github.com/eclipse-tractusx/portal-frontend/issues/1460)  | 10 |
 | Phil | - | - |
 | Evelyn | [R25.03 Release Candidates](https://github.com/eclipse-tractusx/portal/issues/502) and connected preparations | 3 |
 | Kunal | [1335](https://github.com/eclipse-tractusx/portal-frontend/issues/1335)| 3 |
