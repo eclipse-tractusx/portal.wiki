@@ -9,7 +9,7 @@ If you have nothing to show, please note this with "no new changes".
 | Mano | - | - |
 | Lavanya | - | - |
 | Phil | - | - |
-| Evelyn | | - | - |
+| Evelyn |finalize R25.03 for [issuer](https://github.com/eclipse-tractusx/sig-release/issues/1132), [asr](https://github.com/eclipse-tractusx/sig-release/issues/1133), [policy-hub](https://github.com/eclipse-tractusx/sig-release/issues/1134) and support E2E testing for Portal | - | - |
 | Kunal | - | - |
 | Anurag | - | - |
 | Preeti | - | - |
