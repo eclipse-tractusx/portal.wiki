@@ -7,7 +7,7 @@ If you have nothing to show, please note this with "no new changes".
 | --- | --- | --- |
 | Martin | - | - |
 | Mano | - | - |
-| Lavanya | [1520](https://github.com/eclipse-tractusx/portal-frontend/issues/1520), [1517](https://github.com/eclipse-tractusx/portal-frontend/issues/1517), [1208](https://github.com/eclipse-tractusx/portal-frontend/issues/1208) | 5 |
+| Lavanya | [1520](https://github.com/eclipse-tractusx/portal-frontend/issues/1520), [1517](https://github.com/eclipse-tractusx/portal-frontend/issues/1517), [1208](https://github.com/eclipse-tractusx/portal-frontend/issues/1208) + Pr reviews | 5 |
 | Phil | - | - |
 | Evelyn | finalize R25.03 for [issuer](https://github.com/eclipse-tractusx/sig-release/issues/1132), [asr](https://github.com/eclipse-tractusx/sig-release/issues/1133), [policy-hub](https://github.com/eclipse-tractusx/sig-release/issues/1134) and support E2E testing for Portal | 5 |
 | Kunal | - | - |
